@@ -1,0 +1,2 @@
+../Core/Src/response_ci.c:13:6:response_print	1
+../Core/Src/response_ci.c:24:6:response_init	1

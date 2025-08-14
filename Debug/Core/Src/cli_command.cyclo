@@ -1,0 +1,2 @@
+../Core/Src/cli_command.c:16:27:find_command_info	3
+../Core/Src/cli_command.c:27:6:cli_command_execute	3

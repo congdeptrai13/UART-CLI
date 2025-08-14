@@ -1,0 +1,4 @@
+../Core/Src/led_driver.c:9:6:set_led	1
+../Core/Src/led_driver.c:13:6:toggle_led	1
+../Core/Src/led_driver.c:16:6:set_all_led	2
+../Core/Src/led_driver.c:22:6:led_driver_init	1
